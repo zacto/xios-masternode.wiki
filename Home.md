@@ -5,7 +5,7 @@ Welcome to the xios-masternode wiki!
 - Public IP address (note static IP public) for masternode.
 - The XIOS client successfully installed the synchronization with the network.
 # Implement
->All of command will be put into the console in the wallet client program of xios.    
+>All of command will be put into the console in the wallet client program of XIOS.    
 To access the console: The top menu Help -> Debug Windows -> Console. 
   
 1.  Create Private Key for masternode and copy it in to text file for setup the XIOS.Conf  
@@ -49,7 +49,7 @@ Keep the file format is still XIOS.conf
 
 If successful, it will display: successfully started masternode
 
-9. Check your masternode on network by access main interface wallet, Masternode -> Network.
+9. Check your masternode on network by access main interface wallet, Masternode -> XIOS Network.
 
 ## Reference commands
 
