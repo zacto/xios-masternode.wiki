@@ -60,5 +60,5 @@ If successful, it will display: successfully started masternode
 
 Good luck.
 
-If you find it useful: Donate some @Xios 
+If you find it useful: Donate some @Xios    
 2QKUdtBaRu1TH17Gj2ZYgi47gsFS3oTgvV
